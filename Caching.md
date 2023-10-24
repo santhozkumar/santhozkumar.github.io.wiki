@@ -26,3 +26,5 @@ no-store | The response is not allowed to be cached and must be fetched in full 
 
 
 # Back/Forward Cache
+1. Chrome for developers [Page Lifecycle API](https://developer.chrome.com/articles/page-lifecycle-api/)
+2. web.dev [Back/Forward Cache](https://web.dev/articles/bfcache)
