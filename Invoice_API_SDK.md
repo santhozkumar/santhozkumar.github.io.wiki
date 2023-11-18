@@ -1,1 +1,0 @@
-[Form-Recognizer SDK for python](https://learn.microsoft.com/en-us/python/api/overview/azure/ai-formrecognizer-readme?view=azure-python)
