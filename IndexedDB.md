@@ -1,0 +1,4 @@
+- [IndexedDB key characteristics and basic terminology](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Basic_Terminology)
+- [Using IndexedDB](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Using_IndexedDB).
+- For the reference documentation on the IndexedDB API, refer back to the main [IndexedDB API](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API) article and its subpages, which document the types of objects used by IndexedDB
+- [Browser storage quotas and eviction criteria](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria).
