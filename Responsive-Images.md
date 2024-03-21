@@ -1,1 +1,0 @@
-https://freshman.tech/responsive-images/
