@@ -23,3 +23,4 @@ https://cloudinary.com/guides/image-formats/avif-format-a-next-gen-image-format-
 ## TIFF
 Find the web archive links from below url  
 https://www.loc.gov/preservation/digital/formats/fdd/fdd000022.shtml#fromHistory
+https://docs.fileformat.com/image/tiff/#google_vignette
