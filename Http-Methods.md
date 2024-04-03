@@ -11,3 +11,21 @@
 ## 303 - See other
 - you want the method used to be changed to `GET`.
 - This is useful when you want to give a response to a `PUT` method that is not the uploaded resource but a confirmation message such as: 'you successfully uploaded XYZ'
+
+
+# 4xx Client Error Responses
+
+## 401 Unauthorized
+- client request not completed because it lacks valid authentication credentials for the requested resource.
+- user authentication can allow access to the resource.
+
+## 403 Forbidden
+- server understands the request but refuses to authorize it
+- user authentication will not allow access to the resource.  
+
+## 415 Unsupported Media Type
+- Server refuses to accept the request because the payload format is in an unsupported format
+- Format problem due to 'Content-Type' or 'Content-Encoding'. or application inspecting the data directly
+
+
+
