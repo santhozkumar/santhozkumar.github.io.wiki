@@ -23,6 +23,9 @@
 - server understands the request but refuses to authorize it
 - user authentication will not allow access to the resource.  
 
+## 406 Not Acceptable
+If the Accept header does not specify any known media types, the web server could generate an HTTP 406 (Not Acceptable) response message or return a message with a default media type.
+
 ## 415 Unsupported Media Type
 - Server refuses to accept the request because the payload format is in an unsupported format
 - Format problem due to 'Content-Type' or 'Content-Encoding'. or application inspecting the data directly
