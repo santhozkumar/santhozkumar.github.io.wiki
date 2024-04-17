@@ -12,8 +12,10 @@ PostgreSQL stores the timestamptz in UTC value.
  - do nothing with the new record 
  - update the old record with the values from new record on certain columns
 
-INSERT INTO distributors (did, dname)
-    VALUES (5, 'Gizmo Transglobal'), (6, 'Associated Computing, Inc')
-    ON CONFLICT (did) DO UPDATE SET dname = EXCLUDED.dname;
+```sql 
+INSERT INTO distributors (did, dname)  
+    VALUES (5, 'Gizmo Transglobal'), (6, 'Associated Computing, Inc')  
+    ON CONFLICT (did) DO UPDATE SET dname = EXCLUDED.dname;  
+```
 ### useful scenraios
 - where the uniqe(username, otp) constraint, just update the creation and expiration time
