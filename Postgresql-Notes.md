@@ -8,7 +8,7 @@ PostgreSQL stores the timestamptz in UTC value.
 - When you query timestamptz from the database, PostgreSQL converts the UTC value back to the time value of the timezone set by the database server, the user, or the current database connection.
 
 
-## On constraint
+## ON CONFLICT
  - do nothing with the new record 
  - update the old record with the values from new record on certain columns
 
