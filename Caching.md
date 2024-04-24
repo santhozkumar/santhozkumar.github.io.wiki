@@ -10,11 +10,11 @@
 ## Hueristic Caching
 
 
-> HTTP/1.1 200 OK
-> Content-Type: text/html
-> Content-Length: 1024
-> Date: Tue, 22 Feb 2022 22:22:22 GMT
-> Last-Modified: Tue, 22 Feb 2021 22:22:22 GMT
+> HTTP/1.1 200 OK  
+> Content-Type: text/html  
+> Content-Length: 1024  
+> Date: Tue, 22 Feb 2022 22:22:22 GMT  
+> Last-Modified: Tue, 22 Feb 2021 22:22:22 GMT  
 
 in the above response, the resource seems to be last modified an year ago, so   
 the client stores and reuses this response for a while. how long to reuse is upto the   
