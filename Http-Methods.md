@@ -36,7 +36,7 @@ the 100 response indicates that the server wishes to receive the request content
 ## 405 Method Not Allowed
 - target resource doesn't allow the method in request-line 
 - origin server must generate an `Allow` header field in a 405 response containing the methods supported by the targe resource
-- this response is [hueristic cacheable](./Caching#long-lived-caching-for-versioned-urls), unless have some caching mechansims using `Cache-Control` header
+- this response is [hueristic cacheable](./Caching#hueristic-caching), unless have some caching mechansims using `Cache-Control` header
 > Allow: GET, POST, HEAD
 
 ## 406 Not Acceptable
