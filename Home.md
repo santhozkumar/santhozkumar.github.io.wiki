@@ -6,7 +6,7 @@ Welcome to the Santhosh Kumar wiki!
 
 ### Backend Related
 
-[Http Methods](https://github.com/santhozkumar/santhozkumar.github.io/wiki/Http-Methods)
+[HTTP](https://github.com/santhozkumar/santhozkumar.github.io/wiki/HTTP)
 
 [Backend Notes](https://github.com/santhozkumar/santhozkumar.github.io/wiki/Backend-Notes)
 
