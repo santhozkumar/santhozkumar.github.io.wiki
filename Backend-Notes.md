@@ -1,7 +1,4 @@
-## HTTP/1.1 vs HTTP/2
-
-- Rather than the text format that HTTP/1.1 uses, HTTP/2 is a binary format
-
+## HTTP/2
 
 
 ## Old techniques to overcome latency pains in HTTP/1.1
@@ -29,6 +26,14 @@ Today clients can use from six to eight connections per host name.
 Putting images or similar resources on a separate host name that doesn't use any cookies,  
 as the size of cookies these days can be quite significant. By using cookie-free image hosts, you can sometimes increase  
 performance simply by allowing much smaller HTTP
+
+## HTTP/1.1 vs HTTP/2
+
+- Rather than the text format that HTTP/1.1 uses, HTTP/2 is a binary format
+
+
+
+
 
 
 
