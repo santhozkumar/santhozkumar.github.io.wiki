@@ -1,3 +1,13 @@
+# 1xx Informational
+
+HTTP/1.0 don't have any 1xx status codes, server MUST NOT send a 1xx response to an HTTP/1.0 client
+
+## 100 - Continue
+- When the request contains an `Expect` header field that includes a 100-continue expectation,  
+the 100 response indicates that the server wishes to receive the request content
+
+
+
 # 3xx Redirection Messages 
 
 ## 301 - Moved Permanently, 308 - Permanent Redirect
@@ -23,12 +33,15 @@
 - server understands the request but refuses to authorize it
 - user authentication will not allow access to the resource.  
 
+## 405 Method Not Allowed
+- target resource doesn't allow the method in request-line 
+- origin server must generate an `Allow` header field in a 405 response containing the methods supported by the targe resource
+- this response huerestically cacheable, unless have some caching mechansims using `Cache-Control` header
+
 ## 406 Not Acceptable
 If the Accept header does not specify any known media types, the web server could generate an HTTP 406 (Not Acceptable) response message or return a message with a default media type.
 
 ## 415 Unsupported Media Type
 - Server refuses to accept the request because the payload format is in an unsupported format
 - Format problem due to 'Content-Type' or 'Content-Encoding'. or application inspecting the data directly
-
-
 

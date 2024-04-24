@@ -7,6 +7,22 @@
 - [ETag](https://developer.mozilla.org/docs/Web/HTTP/Headers/ETag#Browser_compatibility)
 - [Last-Modified](https://developer.mozilla.org/docs/Web/HTTP/Headers/Last-Modified#Browser_compatibility)
 
+## Hueristic Caching
+
+
+> HTTP/1.1 200 OK
+> Content-Type: text/html
+> Content-Length: 1024
+> Date: Tue, 22 Feb 2022 22:22:22 GMT
+> Last-Modified: Tue, 22 Feb 2021 22:22:22 GMT
+
+in the above response, the resource seems to be last modified an year ago, so   
+the client stores and reuses this response for a while. how long to reuse is upto the   
+implementation but the spec recommends 10% of the time after storing  
+
+Heuristic caching is a workaround that came before Cache-Control support became widely adopted, and basically all responses should explicitly specify a Cache-Control header
+
+
 ### Long-lived caching for versioned URLs  
 When responding to requests for URLs that contain "[fingerprint](https://en.wikipedia.org/wiki/Fingerprint_(computing))" or versioning information, and whose contents are never meant to change, add Cache-Control: max-age=31536000 to your responses.  
 Build tools like webpack can [automate the process](https://webpack.js.org/guides/caching/#output-filenames) of assigning hash fingerprints to your asset URLs.  
