@@ -1,4 +1,15 @@
+In HTTP/1.0, only one http request could be sent over a single TCP Connection, unless   
+Connection:Keep-alive header is used. HTTP/1.1 allows upto 6 concurrent request per   
+domain. these limitations made developers resort to techniques like [domain sharding](https://developer.mozilla.org/en-US/docs/Glossary/Domain_sharding)  
+and [css sprites](https://css-tricks.com/css-sprites/). 
+
+HTTP2 supports unlimited concurrent requests making domain sharding an obsolete requirement when HTTP/2 is enabled
+
+Read this later for HOL blocking issue:
+https://engineering.cred.club/head-of-line-hol-blocking-in-http-1-and-http-2-50b24e9e3372
 ## HTTP/2
+
+find what is Frames, Message, Streams
 
 
 ## Old techniques to overcome latency pains in HTTP/1.1
@@ -6,6 +17,7 @@
 Getting a single big image in HTTP 1.1 is much faster than getting 100 smaller individual ones.  
 So combine multiple small images to form a single larger image.   
 Then, using JavaScript or CSS, you “cut out” pieces of that big image to show smaller individual ones
+
 ### Inlining
 
 data URLs embedded in the CSS file
@@ -30,9 +42,6 @@ performance simply by allowing much smaller HTTP
 ## HTTP/1.1 vs HTTP/2
 
 - Rather than the text format that HTTP/1.1 uses, HTTP/2 is a binary format
-
-
-
 
 
 
@@ -79,3 +88,38 @@ Many CDN and Cloud providers add a custom header to define the client IP. Like f
 - `X-Azure-ClientIP` from Azure
 
 ### Based on userID/token
+
+
+
+
+
+
+
+Give Pricing Plans based on the "CF-IPCountry"
+
+
+
+
+## Email Service (Zoho)
+
+### What is ISP? what is ESP?
+ISP - Inbox service Provider
+ESP - Email service Provider
+
+ESP created specifically to fulfill email marketing needs that usual mailbox providers can’t sustain, allowing you to send email campaigns in bulk
+
+Benefits of ESP:
+- sending large volumes of emails;
+- segmenting email list according to your preferences;
+- creating visually appealing emails with ESP-provided tools;
+- tracking campaign performance.
+
+
+
+
+## Payment Service(Stripe)
+
+
+
+
+
