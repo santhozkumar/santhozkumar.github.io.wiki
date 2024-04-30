@@ -23,6 +23,5 @@ expensive, so reverse proxy handles this, freeing up the resources on origin ser
 
 
 
-
 ## Example Implementations:
 https://muxup.com/2022q3/muxup-implementation-notes#serving-using-caddy

@@ -24,12 +24,15 @@ and provide DDOS Protection
 ## How Cloudfare acts as proxied DNS
 
 https://developers.cloudflare.com/fundamentals/concepts/how-cloudflare-works
+https://developers.cloudflare.com/fundamentals/concepts/cloudflare-ip-addresses/
 
 when a website lookup happens in DNS, if **proxied** is enabled in cloudfare, it 
 returns the anycast IP address, instead of the origin server ip defined in the 
 routing table.
 
-
+# Next 
+https://developers.cloudflare.com/fundamentals/concepts/how-cloudflare-works#how-cloudflare-works-as-a-reverse-proxy
+read the load balancing and cdn architecture
 
 
 # DNS Record Types
