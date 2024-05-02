@@ -15,6 +15,19 @@ HTTP/1.0 don't have any 1xx status codes, server MUST NOT send a 1xx response to
 the 100 response indicates that the server wishes to receive the request content
 
 
+# 2xx ok 
+
+## 200 Ok
+- 
+
+
+## 204 No Content
+- Successfull result of a PUT and DELETE method
+- Save and Continue editing functionality
+- Cacheable by Default, provided an ETag is included in response
+- Can be used as a response to cors-preflight fetch but, firefox seemed to have issue around 2020, so use 200
+
+
 
 # 3xx Redirection Messages 
 

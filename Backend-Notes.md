@@ -78,6 +78,31 @@ performance simply by allowing much smaller HTTP
 12. User ID from the request header (X-Auth-User-ID)
 
 
+## CORS 
+### Steps 
+1. A preflight request uses the method OPTIONS, no body and three headers. 'Access-Control-Request-Method', 'Access-Control-Request-Headers', 'Origin'
+2. If server agrees, respond with empty body, 200 status and headers. 
+    - **Access-Control-Allow-Origin** must be either * or Origin from request.
+    - **Access-Control-Allow-Methods** must have allowed method
+    - **Access-Control-Allow-Headers** must have a list of allowed headers
+    - Additionally, **Access-Control-Max-Age** may specify a number of seconds to cache the permissions.  
+        So the browser won’t have to send a preflight for subsequent requests that satisfy given permissions
+
+- Browser always add the **Origin** header, which contains exactly the origin (domain/protocol/port), without a path
+- by default it only allows Safe headers from the response to be accessed by Javascript
+- to grant javascript access to any other headers, server must send the **Access-Control-Expose-Headers** (API-Key, X-Request-ID) 
+- 
+
+### Safe Headers
+- Cache-Control
+- Content-Language
+- Content-Length
+- Content-Type
+- Expires
+- Last-Modified
+- Pragma
+
+
 ## Rate Limiting
 
 ### Based on client IP
@@ -118,8 +143,3 @@ Benefits of ESP:
 
 
 ## Payment Service(Stripe)
-
-
-
-
-
