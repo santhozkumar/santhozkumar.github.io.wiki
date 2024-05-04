@@ -85,13 +85,16 @@ performance simply by allowing much smaller HTTP
     - **Access-Control-Allow-Origin** must be either * or Origin from request.
     - **Access-Control-Allow-Methods** must have allowed method
     - **Access-Control-Allow-Headers** must have a list of allowed headers
-    - Additionally, **Access-Control-Max-Age** may specify a number of seconds to cache the permissions.  
-        So the browser won’t have to send a preflight for subsequent requests that satisfy given permissions
+    - Additionally, **Access-Control-Max-Age** may specify a number of seconds to cache the permissions.  So the browser 
+    won’t have to send a preflight for subsequent requests that satisfy given permissions. Default:5s, FireFox:24h, Chromium:2h
+3. if your API requires credentials using (`Access-Control-Allow-Credentials`), avoid the wildcard `*` for `Access-Control-Allow-Origin` 
+    and any of the response allow headers, instead dynamically set the value of origin from the Reqeust header
+
 
 - Browser always add the **Origin** header, which contains exactly the origin (domain/protocol/port), without a path
 - by default it only allows Safe headers from the response to be accessed by Javascript
 - to grant javascript access to any other headers, server must send the **Access-Control-Expose-Headers** (API-Key, X-Request-ID) 
-- 
+
 
 ### Safe Headers
 - Cache-Control
@@ -139,7 +142,3 @@ Benefits of ESP:
 - creating visually appealing emails with ESP-provided tools;
 - tracking campaign performance.
 
-
-
-
-## Payment Service(Stripe)
