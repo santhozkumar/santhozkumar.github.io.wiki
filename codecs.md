@@ -8,11 +8,11 @@ The lower the frequency, the fewer the oscillations. High frequencies produce mo
 The units of frequency are called hertz (Hz). Humans with normal hearing can hear sounds between 20 Hz and 20,000 Hz.
 Frequencies above 20,000 Hz are known as ultrasound  
 
-`sample rate` number of samples taken per second.The more samples you take, the smoother the wave becomes.
-`sample size` The size of an individual sample. Mostly 16 bit signed integers
+`sample rate` number of samples taken per second.The more samples you take, the smoother the wave becomes.  
+`sample size` The size of an individual sample. Mostly 16 bit signed integers.  
  `channel count` number of channels contained in the audio signal. In stereo sound, there are two audio sources: one speaker on the left, and one on the right.
-Each of these is represented by one channel.
-two types of audio channel(standard and LFE-Low frequency Enhancement)
+Each of these is represented by one channel.  
+two types of audio channel(standard and LFE-Low frequency Enhancement)  
 Monophonic audio has one channel, stereo sound has two channels, 5.1 surround sound has 6 channels (five standard and one LFE)
 
 - (8 kHz). This is enough for human speech to be comprehensible.
@@ -26,6 +26,7 @@ Monophonic audio has one channel, stereo sound has two channels, 5.1 surround so
 High-resolution (96 kHz) and ultra-high resolution (192 kHz) audio are useful for audio mastering, where you need as much
 quality as possible while manipulating and editing the sound before downsampling to the sample rate you will use for the final product.
 
+##
 
 
 
@@ -42,9 +43,9 @@ In contrast, for recording or broadcasting can use high-latency audio compressio
 ## Media Container Formats
 format of audio and video media files is defined in two/three parts, audio and/or video codec used and container(metadata) format
 
-Popular: Ogg, ASF, QuickTime, RealMedia, Matroska, and DivX Media Format
-ISO Standardized: MPEG transport stream, MPEG program stream, MP4, and ISO base media file format
-AVI, 
+Popular         : Ogg, ASF, QuickTime, RealMedia, Matroska, and DivX Media Format  
+ISO Standardized: MPEG transport stream, MPEG program stream, MP4, and ISO base media file format.
+Other           : AVI 
 
 
 # Video Codec 

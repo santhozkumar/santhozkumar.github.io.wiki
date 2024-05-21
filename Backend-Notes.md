@@ -122,12 +122,6 @@ Many CDN and Cloud providers add a custom header to define the client IP. Like f
 
 
 
-
-Give Pricing Plans based on the "CF-IPCountry"
-
-
-
-
 ## Email Service (Zoho)
 
 ### What is ISP? what is ESP?
@@ -141,4 +135,7 @@ Benefits of ESP:
 - segmenting email list according to your preferences;
 - creating visually appealing emails with ESP-provided tools;
 - tracking campaign performance.
+
+
+
 

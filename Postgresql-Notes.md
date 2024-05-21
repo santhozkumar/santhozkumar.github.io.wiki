@@ -42,3 +42,55 @@ varchar(n) |   variable-length with limit
 # Tips 
 When inserting a lot of data at the same time, consider using the [COPY](https://www.postgresql.org/docs/current/sql-copy.html) command.
 It is not as flexible as the INSERT command, but is more efficient. Refer to Section 14.4 for more information on improving bulk loading performance.
+
+
+## Schemas
+
+
+### Use Cases
+- To allow many users to use one database without interfering with each other
+- To organize database objects into logical groups to make them more manageable.
+- Third-party applications can be put into separate schemas so they do not collide with the names of other objects
+
+
+
+The first schema named in the search path is called the current schema. Aside
+from being the first schema searched, it is also the schema in which new tables
+will be created if the CREATE TABLE command does not specify a schema name
+
+```sql
+SHOW search_path;
+```
+
+```
+ search_path
+--------------
+ "$user", public
+```
+
+```
+SET search_path TO myschema,public;
+```
+
+Every DB contains the `pg_catalog schema` and `information_schema`, which are implicitly queried, 
+when the schema name not given in the query
+
+avoid using pg_ prefix when naming tables
+
+
+## IN vs ANY
+[How to use ANY instead of IN in a WHERE clause?](https://stackoverflow.com/questions/31191507/how-to-use-any-instead-of-in-in-a-where-clause/31192557#31192557)
+There are two variants of IN expressions:
+
+- expression IN (subquery)
+- expression IN (value [, ...])
+
+Similarly, two variants with the ANY construct:  
+
+- expression operator ANY (subquery)
+- expression operator ANY (array expression)
+
+Internally, IN is rewritten with = ANY  
+NOT IN is rewritten with <> ALL
+
+

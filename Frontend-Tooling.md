@@ -15,3 +15,10 @@ generate a single js file from the application code to run in browser
 
 
 ## Rollup
+
+export the object or array with options in rollup.config.js
+
+input  
+output  
+plugins
+watch  
