@@ -94,3 +94,17 @@ Internally, IN is rewritten with = ANY
 NOT IN is rewritten with <> ALL
 
 
+
+## PostgreSQL Extensions
+
+Use pgrx framework to build the extensions for postgres
+
+### Full Text Search Extension
+
+
+Two ways to poke with the way data storage engine in postgres
+- Index access method   (when creating index with `CREATE INDEX` command as an option)
+- Table Access method   (modify the way table data is stored, new introduced in 2019)
+
+
+
