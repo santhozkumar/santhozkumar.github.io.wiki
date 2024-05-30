@@ -1,3 +1,11 @@
+# Manuals to read
+
+Linux Namespace 
+cgroups
+inode
+overlayfs
+
+
 ### what are containers?
 Containers is a loose construct made by utilizing Linux namespaces and control groups or cgroups.
 
@@ -21,4 +29,26 @@ layer (including the writable layer) needs read access to it, it just uses the e
 the file is copied into that layer and modified
 
 
-### OCI Image Format
+### OCI Image Format Specification
+### OCI Runtime Specification
+## OCI Distribution Specification
+
+### Pulling manifest and Blob
+
+`GET /v2/<name>/manifests/<reference>`
+
+<name> refers to the namespace of the repository
+<reference> MUST be either (a) the digest of the manifest or (b) a tag.
+
+`200 ok`
+The Docker-Content-Digest header, if present on the response, returns the canonical digest of the uploaded blob which MAY differ from the provided digest.
+
+`GET /v2/<name>/blobs/<digest>`
+
+
+
+later :
+
+Pushing Manifests with Subject
+
+Listing Referrers

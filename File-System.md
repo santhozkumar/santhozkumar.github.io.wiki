@@ -1,4 +1,6 @@
-## Journalling
+## Inode 
+
+## Journaling
 
 A journaling file system is a file system that keeps track of changes not yet committed to the
 file system's main part by recording the goal of such changes in a data structure
@@ -56,3 +58,11 @@ Both XFS and ext4 support a system called journaling
 
 ## /proc filesystem
 https://en.wikipedia.org/wiki/Procfs
+
+
+
+## Overlay FS
+
+An overlay-filesystem tries to present a filesystem which is the result over overlaying
+one filesystem on top of the other.
+
