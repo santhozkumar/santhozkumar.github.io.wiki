@@ -65,3 +65,13 @@ price: 50 per person
 [link](https://www.900kandiecopark.com/)
 - 250 rs ticket
 - GlassBridge and SkyWalk only notable adventures for us
+
+
+
+# Tour Agent Prices
+## Surendran Balaiya 
+
+
+
+### Possible Travel routes
+https://www.reddit.com/r/Kerala/comments/18b9ppv/help_in_planning_for_wayanad_trip/#:~:text=List%20of%20places%20we%20want,one%20who%20can%27t%20miss.
