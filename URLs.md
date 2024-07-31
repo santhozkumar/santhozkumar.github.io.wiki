@@ -30,3 +30,11 @@ https://github.com/thomasjungblut/go-sstables
 
 ## Distributed course 
 https://www.youtube.com/watch?v=uNQGP0yupn0&list=PLNPUF5QyWU8PydLG2cIJrCvnn5I_exhYx&index=20
+
+
+## Kafka
+https://eng.lyft.com/operating-apache-kafka-clusters-24-7-without-a-global-ops-team-417813a5ce70
+https://eng.lyft.com/building-an-adaptive-multi-tenant-stream-bus-with-kafka-and-golang-5f1410bf2b40
+https://netflixtechblog.com/how-netflix-uses-druid-for-real-time-insights-to-ensure-a-high-quality-experience-19e1e8568d06
+https://www.confluent.io/thank-you/apache-kafka-talk-series/introduction-to-stream-processing-with-apache-kafka/
+https://www.confluent.io/apache-kafka-talk-series/
