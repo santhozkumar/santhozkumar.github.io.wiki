@@ -26,3 +26,7 @@ https://hacks.mozilla.org/2017/02/what-makes-webassembly-fast/
 https://topic.alibabacloud.com/a/implementation-of-the-bitcask-storage-model-merge-and-hint-files_8_8_31516931.html
 https://db.in.tum.de/~leis/papers/ART.pdf
 https://github.com/thomasjungblut/go-sstables
+
+
+## Distributed course 
+https://www.youtube.com/watch?v=uNQGP0yupn0&list=PLNPUF5QyWU8PydLG2cIJrCvnn5I_exhYx&index=20
