@@ -41,10 +41,18 @@ performance simply by allowing much smaller HTTP
 
 ## HTTP/1.1 vs HTTP/2
 
-- Rather than the text format that HTTP/1.1 uses, HTTP/2 is a binary format
+- Rather than the text format that HTTP/1.1 uses, HTTP/2 is a binary format  
 
+### Prioritization
+HTTP/2 offers a feature called weighted prioritization. This allows developers to decide which page resources will load first, every time. In HTTP/2, when a client makes a request for a webpage, the server sends several streams of data to the client at once, instead of sending one thing after another. This method of data delivery is known as multiplexing. Developers can assign each of these data streams a different weighted value, and the value tells the client which data stream to render first
 
+### Server Push
 
+add a specially formatted Link header to the response. **Only relative links** will be pushed by cloudfare(yet to verify), which means it won't work with third party resources
+```
+Link: </asset/to/push.js>; rel=preload; as=script
+```
+![Server Push](https://blog.cloudflare.com/content/images/2016/04/http2-server-push-2.png)
 
 ## Common Middlewares
 
